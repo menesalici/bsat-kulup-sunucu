@@ -1,0 +1,9 @@
+               total        used        free      shared  buff/cache   available
+Bellek:         30Gi       5.2Gi        20Gi        78Mi       5.7Gi        25Gi
+Takas:         8.0Gi          0B       8.0Gi
+Dosya sistemi  Boyut  Dolu   Boş Kullanım% Bağlanılan yer
+/dev/nvme0n1p5   98G   56G   37G       61% /
+20
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp108s0         DOWN           
+wlo1             UP             192.168.1.105/24 fe80::1520:12a3:3ea9:37bb/64 
